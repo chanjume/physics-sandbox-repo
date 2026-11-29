@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TIMBERFALL — Bridge &amp; Boom Sandbox</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="stage">
+  <canvas id="game" width="1280" height="720"></canvas>
+  <div id="hud">
+    <div id="title">TIMBERFALL <span>Bridge &amp; Boom Sandbox</span></div>
+    <div id="level-tabs"></div>
+    <div id="stats">
+      <span id="stat-budget">Budget $100</span>
+      <span id="stat-score">Score 0</span>
+      <span id="stat-stress">Stress 0%</span>
+      <span id="stat-status">Build a bridge, then drive the truck across!</span>
+    </div>
+  </div>
+  <div id="toolbar"></div>
+  <div id="hint">Drag to place beams &middot; Click to spawn parts &middot; Space: drive / pause &middot; R: reset &middot; 1&ndash;9: tools</div>
+  <div id="banner" class="hidden"></div>
+</div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
